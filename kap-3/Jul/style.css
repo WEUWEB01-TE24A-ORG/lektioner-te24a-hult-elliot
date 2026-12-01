@@ -1,0 +1,37 @@
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+body, h1, h2, h3, h4, h5, h6, p, ul {
+    margin: 0;
+    padding: 0;
+}
+body {
+
+}
+.kontainer {
+    header {
+        padding: 10px;
+        h1 {
+            text-align: center;
+            font-size: 67px;
+        }
+        nav {
+            display: flex;
+            padding: 10px;
+            width:30%;
+            height:50%;
+            margin: 0px auto;
+            a {
+                margin: 0px auto;
+
+            }
+            .aktiv {
+
+            }
+        }
+    }
+}
