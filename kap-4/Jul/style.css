@@ -1,4 +1,7 @@
 /* Enkel CSS-reset */
+:root {
+    --p: 255;
+}
 html {
     box-sizing: border-box;
 }
@@ -12,6 +15,29 @@ body, h1, h2, h3, h4, h5, h6, p, ul {
 body {
     background-color: rgb(48, 48, 48);
 }
+nav {
+    background-color: lightgray;
+    border-radius: 5px;
+    display: flex;
+    padding: 10px;
+    width:30%;
+    height:50%;
+    margin: 0px auto;
+    
+    a {
+        border-radius: 5px;
+        margin: 0px auto;
+        width: 33%;
+        background-color: gray;
+        text-align: center;
+        font-size: 40px;
+        text-decoration: none;
+        color: white;
+    }
+    .aktiv {
+        background-color: darkslategray;
+    }
+}
 .kontainer {
     header {
         padding: 10px;
@@ -20,29 +46,11 @@ body {
             text-align: center;
             font-size: 67px;
         }
-        nav {
-            display: flex;
-            padding: 10px;
-            width:30%;
-            height:50%;
-            margin: 0px auto;
-            a {
-                margin: 0px auto;
-                width: 33%;
-                background-color: gray;
-                text-align: center;
-                font-size: 40px;
-                text-decoration: none;
-                color: white;
-            }
-            .aktiv {
-                background-color: darkslategray;
-            }
-        }
+        
     }
     main {
         .del {
-            box-shadow: 0px 0px 10px 5px gray;
+            box-shadow: 0 0 10px 5px gray;
             width:fit-content;
             padding: 10px;
             border-radius: 10px;
@@ -50,6 +58,7 @@ body {
             background-color: darkgreen;
             border: solid rgb(0, 60, 0) 5px;
             color: white;
+            
             p {
                 text-align: center;
 
@@ -71,6 +80,17 @@ body {
                 width:25%;
                 margin: 0px auto;
             }
+            button {
+                width:200px;
+                height:75px;
+            }
+            .pp:hover {
+                color: blue;
+                background-color: rgb(var(--p,1), var(--p,1), var(--p,1));
+                --p: 100;
+                
+            }
+            
         }
     }
 }
